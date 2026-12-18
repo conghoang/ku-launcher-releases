@@ -1,4 +1,8 @@
-hcm-15-6b7aec5
-vn_ku_style_dark.json 92979 https://github.com/conghoang/ku-launcher-releases/releases/download/kumap3dtest-slim-hcm-10/vn_ku_style_dark.json
-ku_detail.mbtiles 23740416 https://github.com/conghoang/ku-launcher-releases/releases/download/kumap3dtest-hcm-data-15/ku_detail.mbtiles
-vn_ku.mbtiles 44244992 https://github.com/conghoang/ku-launcher-releases/releases/download/kumap3dtest-hcm-data-15/vn_ku.mbtiles
+hcm-16-5e94dda
+vn_ku_style_dark.json 92979 https://github.com/conghoang/ku-launcher-releases/releases/download/kumap3dtest-hcm-data-16/vn_ku_style_dark.json
+ku_detail.mbtiles 23703552 https://github.com/conghoang/ku-launcher-releases/releases/download/kumap3dtest-hcm-data-16/ku_detail.mbtiles
+vn_ku.mbtiles 44244992 https://github.com/conghoang/ku-launcher-releases/releases/download/kumap3dtest-hcm-data-16/vn_ku.mbtiles
+# the same files on MR Ku's PC over the tailnet, tried first by the v11+ app
+alt vn_ku_style_dark.json http://100.70.245.17:8961/vn_ku_style_dark.json
+alt ku_detail.mbtiles http://100.70.245.17:8961/ku_detail.mbtiles
+alt vn_ku.mbtiles http://100.70.245.17:8961/vn_ku.mbtiles
